@@ -41,7 +41,7 @@
 
 ### 📌 About Me
 
-I am a Computer Information Systems and Technology student specializing in Cybersecurity at The University of Texas at Dallas, holding an Associate of Applied Science in Interactive Simulation & Game Technology from Dallas College. I build tools that automate workflows, streamline IT operations, and enhance data pipelines.
+I am a Computer Information Systems and Technology student specializing in Cybersecurity at The University of Texas at Dallas, holding an Associate of Applied Science in Interactive Simulation & Game Technology from Dallas College. I build tools that automate my daily life and my workflows, work on different IT operations, and enhance data pipelines overtime.
 
 * 🌍 **Location:** Dallas, Texas
 * 🎓 **Education:** BS in CISTECH (Cybersecurity) @ UT Dallas | AAS in Interactive Simulation & Game Tech @ Dallas College
