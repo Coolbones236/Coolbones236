@@ -4,11 +4,11 @@
 
 # Hi 👋, I'm David Fernandez (Coolbones236)
 
-**CISTECH Undergraduate & IT Specialist | Python Automation & Security Tools**
+**CISTECH Undergraduate & IT Specialist | Python Automation & Security Tools | Founder, Obinyx Labs**
 
 [![Obinyx Labs](https://img.shields.io/badge/Obinyx%20Labs-744FC6?style=for-the-badge&logo=googlechrome&logoColor=white)](https://obinyxlabs.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/david-fernandez-utd)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dal637489@utdallas.edu)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contact@obinyxlabs.com)
 
 <br />
 
